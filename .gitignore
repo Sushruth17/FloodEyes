@@ -26,3 +26,7 @@ eval/results/cache/
 .DS_Store
 .idea/
 .vscode/
+
+# Local planning notes (not published)
+PLAN.md
+CLAUDE.md

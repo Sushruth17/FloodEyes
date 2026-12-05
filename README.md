@@ -4,8 +4,7 @@
 
 Flood Eyes aims to estimate live street-level flood depth from crowdsourced photos, using Gemini to read
 reference objects (tyres, kerbs, people) and deterministic code to turn the depth into a passability
-verdict. It was started for the Google Cloud AI Builder Cup 2026 (Sustainability & Social Impact). The
-full design is in [PLAN.md](PLAN.md).
+verdict. It was started for the Google Cloud AI Builder Cup 2026 (Sustainability & Social Impact).
 
 > **Warning: not safe for real navigation or safety decisions.** This is an early research prototype.
 > Its depth estimates have not been validated (see [Evaluation](#evaluation)), its reference heights are
@@ -26,7 +25,7 @@ full design is in [PLAN.md](PLAN.md).
 - **Tests:** 9 unit tests (`pytest`).
 
 ## Planned (not built)
-Everything else in [PLAN.md](PLAN.md): the photo-intake pipeline, WhatsApp/Telegram bot, mobile report
+Everything else: the photo-intake pipeline, WhatsApp/Telegram bot, mobile report
 page, fusion of multiple reports, public dashboard, water-spread prediction, routing, and Cloud Run /
 Firebase deployment. None of it exists in this repository yet.
 

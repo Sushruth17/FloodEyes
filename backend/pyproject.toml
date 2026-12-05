@@ -3,6 +3,8 @@ name = "floodeyes"
 version = "0.1.0"
 description = "Flood Eyes backend: live street-level flood depth from crowdsourced photos"
 requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = ["../LICENSE"]
 dependencies = [
     "google-genai>=2.26",
     "pydantic>=2.9",

@@ -34,6 +34,12 @@ CACHE = RESULTS / "cache"
 
 
 def load_rows(labels_path: Path, split: str) -> list[dict]:
+    if not Path(labels_path).exists():
+        sys.exit(
+            f"Missing labels file: {labels_path}\n"
+            "Create labels with two independent labellers, then run eval/adjudicate.py "
+            "(see eval/LABELING_GUIDE.md)."
+        )
     with open(EVAL / "data" / "manifest.csv") as f:
         manifest = {r["image_id"]: r for r in csv.DictReader(f)}
     with open(labels_path) as f:

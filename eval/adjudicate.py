@@ -22,6 +22,8 @@ OUT_FIELDS = ["image_id", "depth_band", "car_passable", "notes"]
 
 
 def read(path: Path) -> dict:
+    if not Path(path).exists():
+        sys.exit(f"Missing labels file: {path}\nSee eval/LABELING_GUIDE.md to create it.")
     with open(path) as f:
         return {r["image_id"]: r for r in csv.DictReader(f)}
 
